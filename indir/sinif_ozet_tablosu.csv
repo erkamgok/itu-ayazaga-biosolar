@@ -1,0 +1,4 @@
+﻿karar_kodu,karar_sinifi,bina_sayisi,toplam_cati_m2,ort_lst_c,maks_lst_c,ort_verim_kaybi_yuzde,toplam_panel,toplam_yeni_kwp,toplam_yillik_mwh,ek_mwh_dt5,ek_mwh_dt8,ek_mwh_dt10
+1,Sınıf 1: Mevcut GES + Yeşil Çatı İyileştirme,14,34909.2,43.68,45.08,7.47,2215,920.5,1074.2,11.82,18.92,23.65
+2,Sınıf 2: Yeni GES + Yeşil Çatı (Biosolar),20,74343.1,45.06,46.53,8.03,10151,4189.6,4912.5,54.03,86.45,108.09
+3,Sınıf 3: Standart GES veya Pasif Soğutma,74,92310.6,43.88,49.57,7.55,4153,1746.2,2017.7,22.17,35.51,44.41

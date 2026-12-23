@@ -1,0 +1,1818 @@
+{
+ "type": "FeatureCollection",
+ "name": "itu_ayazaga_mevcut_ges_5254",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::5254"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 1,
+    "bina_id": 1,
+    "env_id": "r3324674",
+    "bina_adi": "Elektrik-Elektronik Fakültesi",
+    "dizi_no": 1,
+    "modul_sayisi": 13,
+    "alan_m2": 70.9,
+    "kurulu_kwp": 5.36,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418044.0,
+        4552592.0
+       ],
+       [
+        418049.1,
+        4552592.0
+       ],
+       [
+        418049.1,
+        4552578.1
+       ],
+       [
+        418044.0,
+        4552578.1
+       ],
+       [
+        418044.0,
+        4552592.0
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 2,
+    "bina_id": 1,
+    "env_id": "r3324674",
+    "bina_adi": "Elektrik-Elektronik Fakültesi",
+    "dizi_no": 2,
+    "modul_sayisi": 5,
+    "alan_m2": 25.5,
+    "kurulu_kwp": 2.06,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418079.3,
+        4552653.8
+       ],
+       [
+        418084.3,
+        4552653.8
+       ],
+       [
+        418084.3,
+        4552648.7
+       ],
+       [
+        418079.3,
+        4552648.7
+       ],
+       [
+        418079.3,
+        4552653.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 3,
+    "bina_id": 1,
+    "env_id": "r3324674",
+    "bina_adi": "Elektrik-Elektronik Fakültesi",
+    "dizi_no": 3,
+    "modul_sayisi": 3,
+    "alan_m2": 15.0,
+    "kurulu_kwp": 1.24,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418068.4,
+        4552542.1
+       ],
+       [
+        418074.4,
+        4552542.1
+       ],
+       [
+        418074.4,
+        4552539.6
+       ],
+       [
+        418068.4,
+        4552539.6
+       ],
+       [
+        418068.4,
+        4552542.1
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 4,
+    "bina_id": 1,
+    "env_id": "r3324674",
+    "bina_adi": "Elektrik-Elektronik Fakültesi",
+    "dizi_no": 4,
+    "modul_sayisi": 3,
+    "alan_m2": 14.8,
+    "kurulu_kwp": 1.24,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418075.7,
+        4552647.6
+       ],
+       [
+        418079.3,
+        4552647.6
+       ],
+       [
+        418079.3,
+        4552643.5
+       ],
+       [
+        418075.7,
+        4552643.5
+       ],
+       [
+        418075.7,
+        4552647.6
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 5,
+    "bina_id": 1,
+    "env_id": "r3324674",
+    "bina_adi": "Elektrik-Elektronik Fakültesi",
+    "dizi_no": 5,
+    "modul_sayisi": 24,
+    "alan_m2": 128.8,
+    "kurulu_kwp": 9.9,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418009.5,
+        4552638.2
+       ],
+       [
+        418016.5,
+        4552638.2
+       ],
+       [
+        418016.5,
+        4552619.8
+       ],
+       [
+        418009.5,
+        4552619.8
+       ],
+       [
+        418009.5,
+        4552638.2
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 6,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 1,
+    "modul_sayisi": 81,
+    "alan_m2": 159.0,
+    "kurulu_kwp": 33.3,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418001.1,
+        4552830.3
+       ],
+       [
+        418017.0,
+        4552830.3
+       ],
+       [
+        418017.0,
+        4552820.3
+       ],
+       [
+        418001.1,
+        4552820.3
+       ],
+       [
+        418001.1,
+        4552830.3
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 7,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 2,
+    "modul_sayisi": 33,
+    "alan_m2": 65.1,
+    "kurulu_kwp": 13.57,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417992.8,
+        4552826.3
+       ],
+       [
+        418001.6,
+        4552826.3
+       ],
+       [
+        418001.6,
+        4552818.9
+       ],
+       [
+        417992.8,
+        4552818.9
+       ],
+       [
+        417992.8,
+        4552826.3
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 8,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 3,
+    "modul_sayisi": 21,
+    "alan_m2": 41.5,
+    "kurulu_kwp": 8.63,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417950.0,
+        4552811.5
+       ],
+       [
+        417955.0,
+        4552811.5
+       ],
+       [
+        417955.0,
+        4552803.2
+       ],
+       [
+        417950.0,
+        4552803.2
+       ],
+       [
+        417950.0,
+        4552811.5
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 9,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 4,
+    "modul_sayisi": 22,
+    "alan_m2": 42.6,
+    "kurulu_kwp": 9.04,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417991.6,
+        4552835.8
+       ],
+       [
+        418002.0,
+        4552835.8
+       ],
+       [
+        418002.0,
+        4552831.7
+       ],
+       [
+        417991.6,
+        4552831.7
+       ],
+       [
+        417991.6,
+        4552835.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 10,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 5,
+    "modul_sayisi": 10,
+    "alan_m2": 20.2,
+    "kurulu_kwp": 4.11,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417952.4,
+        4552828.9
+       ],
+       [
+        417964.3,
+        4552828.9
+       ],
+       [
+        417964.3,
+        4552827.2
+       ],
+       [
+        417952.4,
+        4552827.2
+       ],
+       [
+        417952.4,
+        4552828.9
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 11,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 6,
+    "modul_sayisi": 11,
+    "alan_m2": 20.9,
+    "kurulu_kwp": 4.52,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417949.8,
+        4552842.9
+       ],
+       [
+        417962.1,
+        4552842.9
+       ],
+       [
+        417962.1,
+        4552841.2
+       ],
+       [
+        417949.8,
+        4552841.2
+       ],
+       [
+        417949.8,
+        4552842.9
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 12,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 7,
+    "modul_sayisi": 13,
+    "alan_m2": 26.2,
+    "kurulu_kwp": 5.34,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417950.9,
+        4552838.7
+       ],
+       [
+        417962.8,
+        4552838.7
+       ],
+       [
+        417962.8,
+        4552836.5
+       ],
+       [
+        417950.9,
+        4552836.5
+       ],
+       [
+        417950.9,
+        4552838.7
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 13,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 8,
+    "modul_sayisi": 9,
+    "alan_m2": 17.0,
+    "kurulu_kwp": 3.7,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417953.1,
+        4552847.9
+       ],
+       [
+        417961.2,
+        4552847.9
+       ],
+       [
+        417961.2,
+        4552845.8
+       ],
+       [
+        417953.1,
+        4552845.8
+       ],
+       [
+        417953.1,
+        4552847.9
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 14,
+    "bina_id": 6,
+    "env_id": "r21423680",
+    "bina_adi": "Turgut Özal Yabancı Diller Yüksekokulu Kongre ve Öğrenci Sosyal Merkezi",
+    "dizi_no": 9,
+    "modul_sayisi": 7,
+    "alan_m2": 12.5,
+    "kurulu_kwp": 2.88,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417937.8,
+        4552864.5
+       ],
+       [
+        417940.4,
+        4552864.5
+       ],
+       [
+        417940.4,
+        4552859.7
+       ],
+       [
+        417937.8,
+        4552859.7
+       ],
+       [
+        417937.8,
+        4552864.5
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 15,
+    "bina_id": 12,
+    "env_id": "w145397494",
+    "bina_adi": "75. Yıl Öğrenci Sosyal Merkezi",
+    "dizi_no": 1,
+    "modul_sayisi": 65,
+    "alan_m2": 199.4,
+    "kurulu_kwp": 26.74,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417848.0,
+        4552631.0
+       ],
+       [
+        417859.2,
+        4552631.0
+       ],
+       [
+        417859.2,
+        4552613.2
+       ],
+       [
+        417848.0,
+        4552613.2
+       ],
+       [
+        417848.0,
+        4552631.0
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 16,
+    "bina_id": 12,
+    "env_id": "w145397494",
+    "bina_adi": "75. Yıl Öğrenci Sosyal Merkezi",
+    "dizi_no": 2,
+    "modul_sayisi": 104,
+    "alan_m2": 320.1,
+    "kurulu_kwp": 42.79,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417848.2,
+        4552603.5
+       ],
+       [
+        417864.7,
+        4552603.5
+       ],
+       [
+        417864.7,
+        4552584.1
+       ],
+       [
+        417848.2,
+        4552584.1
+       ],
+       [
+        417848.2,
+        4552603.5
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 17,
+    "bina_id": 12,
+    "env_id": "w145397494",
+    "bina_adi": "75. Yıl Öğrenci Sosyal Merkezi",
+    "dizi_no": 3,
+    "modul_sayisi": 67,
+    "alan_m2": 208.8,
+    "kurulu_kwp": 27.57,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417856.6,
+        4552576.2
+       ],
+       [
+        417868.2,
+        4552576.2
+       ],
+       [
+        417868.2,
+        4552558.2
+       ],
+       [
+        417856.6,
+        4552558.2
+       ],
+       [
+        417856.6,
+        4552576.2
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 18,
+    "bina_id": 24,
+    "env_id": "w249591366",
+    "bina_adi": "Prof. Dr. Ali İhsan Aldoğan Kız Öğrenci Yurdu",
+    "dizi_no": 1,
+    "modul_sayisi": 29,
+    "alan_m2": 150.0,
+    "kurulu_kwp": 11.93,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417599.0,
+        4552380.8
+       ],
+       [
+        417609.0,
+        4552380.8
+       ],
+       [
+        417609.0,
+        4552365.8
+       ],
+       [
+        417599.0,
+        4552365.8
+       ],
+       [
+        417599.0,
+        4552380.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 19,
+    "bina_id": 24,
+    "env_id": "w249591366",
+    "bina_adi": "Prof. Dr. Ali İhsan Aldoğan Kız Öğrenci Yurdu",
+    "dizi_no": 2,
+    "modul_sayisi": 110,
+    "alan_m2": 560.0,
+    "kurulu_kwp": 45.26,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417596.0,
+        4552365.8
+       ],
+       [
+        417616.0,
+        4552365.8
+       ],
+       [
+        417616.0,
+        4552337.8
+       ],
+       [
+        417596.0,
+        4552337.8
+       ],
+       [
+        417596.0,
+        4552365.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 20,
+    "bina_id": 24,
+    "env_id": "w249591366",
+    "bina_adi": "Prof. Dr. Ali İhsan Aldoğan Kız Öğrenci Yurdu",
+    "dizi_no": 3,
+    "modul_sayisi": 130,
+    "alan_m2": 660.0,
+    "kurulu_kwp": 53.49,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417600.5,
+        4552332.8
+       ],
+       [
+        417622.5,
+        4552332.8
+       ],
+       [
+        417622.5,
+        4552302.8
+       ],
+       [
+        417600.5,
+        4552302.8
+       ],
+       [
+        417600.5,
+        4552332.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 21,
+    "bina_id": 24,
+    "env_id": "w249591366",
+    "bina_adi": "Prof. Dr. Ali İhsan Aldoğan Kız Öğrenci Yurdu",
+    "dizi_no": 4,
+    "modul_sayisi": 11,
+    "alan_m2": 56.0,
+    "kurulu_kwp": 4.53,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417607.0,
+        4552302.8
+       ],
+       [
+        417615.0,
+        4552302.8
+       ],
+       [
+        417615.0,
+        4552295.8
+       ],
+       [
+        417607.0,
+        4552295.8
+       ],
+       [
+        417607.0,
+        4552302.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 22,
+    "bina_id": 25,
+    "env_id": "w249591367",
+    "bina_adi": "Altan Edige Kız Öğrenci Yurdu",
+    "dizi_no": 1,
+    "modul_sayisi": 17,
+    "alan_m2": 60.0,
+    "kurulu_kwp": 7.0,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417667.5,
+        4552356.8
+       ],
+       [
+        417673.5,
+        4552356.8
+       ],
+       [
+        417673.5,
+        4552346.8
+       ],
+       [
+        417667.5,
+        4552346.8
+       ],
+       [
+        417667.5,
+        4552356.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 23,
+    "bina_id": 25,
+    "env_id": "w249591367",
+    "bina_adi": "Altan Edige Kız Öğrenci Yurdu",
+    "dizi_no": 2,
+    "modul_sayisi": 142,
+    "alan_m2": 501.4,
+    "kurulu_kwp": 58.44,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417665.0,
+        4552345.2
+       ],
+       [
+        417683.3,
+        4552345.2
+       ],
+       [
+        417683.3,
+        4552317.8
+       ],
+       [
+        417665.0,
+        4552317.8
+       ],
+       [
+        417665.0,
+        4552345.2
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 24,
+    "bina_id": 25,
+    "env_id": "w249591367",
+    "bina_adi": "Altan Edige Kız Öğrenci Yurdu",
+    "dizi_no": 3,
+    "modul_sayisi": 158,
+    "alan_m2": 557.6,
+    "kurulu_kwp": 65.02,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417669.7,
+        4552313.2
+       ],
+       [
+        417690.2,
+        4552313.2
+       ],
+       [
+        417690.2,
+        4552286.0
+       ],
+       [
+        417669.7,
+        4552286.0
+       ],
+       [
+        417669.7,
+        4552313.2
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 25,
+    "bina_id": 25,
+    "env_id": "w249591367",
+    "bina_adi": "Altan Edige Kız Öğrenci Yurdu",
+    "dizi_no": 4,
+    "modul_sayisi": 13,
+    "alan_m2": 48.0,
+    "kurulu_kwp": 5.35,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417677.0,
+        4552286.0
+       ],
+       [
+        417683.0,
+        4552286.0
+       ],
+       [
+        417683.0,
+        4552278.0
+       ],
+       [
+        417677.0,
+        4552278.0
+       ],
+       [
+        417677.0,
+        4552286.0
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 26,
+    "bina_id": 55,
+    "env_id": "w240033887",
+    "bina_adi": "Dr. Orhan Öcalgiray Moleküler Biyoloji-Biyoteknoloji ve Genetik Araştırmalar Merkezi",
+    "dizi_no": 1,
+    "modul_sayisi": 44,
+    "alan_m2": 103.6,
+    "kurulu_kwp": 18.1,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418078.3,
+        4552940.3
+       ],
+       [
+        418085.7,
+        4552940.3
+       ],
+       [
+        418085.7,
+        4552926.3
+       ],
+       [
+        418078.3,
+        4552926.3
+       ],
+       [
+        418078.3,
+        4552940.3
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 27,
+    "bina_id": 55,
+    "env_id": "w240033887",
+    "bina_adi": "Dr. Orhan Öcalgiray Moleküler Biyoloji-Biyoteknoloji ve Genetik Araştırmalar Merkezi",
+    "dizi_no": 2,
+    "modul_sayisi": 11,
+    "alan_m2": 26.0,
+    "kurulu_kwp": 4.52,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418087.3,
+        4552943.8
+       ],
+       [
+        418093.8,
+        4552943.8
+       ],
+       [
+        418093.8,
+        4552939.8
+       ],
+       [
+        418087.3,
+        4552939.8
+       ],
+       [
+        418087.3,
+        4552943.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 28,
+    "bina_id": 55,
+    "env_id": "w240033887",
+    "bina_adi": "Dr. Orhan Öcalgiray Moleküler Biyoloji-Biyoteknoloji ve Genetik Araştırmalar Merkezi",
+    "dizi_no": 3,
+    "modul_sayisi": 60,
+    "alan_m2": 138.7,
+    "kurulu_kwp": 24.68,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418093.8,
+        4552943.8
+       ],
+       [
+        418104.0,
+        4552943.8
+       ],
+       [
+        418104.0,
+        4552930.2
+       ],
+       [
+        418093.8,
+        4552930.2
+       ],
+       [
+        418093.8,
+        4552943.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 29,
+    "bina_id": 63,
+    "env_id": "w721525120",
+    "bina_adi": "İTÜ Bilgi İşlem Daire Başkanlığı",
+    "dizi_no": 1,
+    "modul_sayisi": 40,
+    "alan_m2": 84.0,
+    "kurulu_kwp": 16.47,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417710.0,
+        4552909.8
+       ],
+       [
+        417722.0,
+        4552909.8
+       ],
+       [
+        417722.0,
+        4552902.8
+       ],
+       [
+        417710.0,
+        4552902.8
+       ],
+       [
+        417710.0,
+        4552909.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 30,
+    "bina_id": 63,
+    "env_id": "w721525120",
+    "bina_adi": "İTÜ Bilgi İşlem Daire Başkanlığı",
+    "dizi_no": 2,
+    "modul_sayisi": 80,
+    "alan_m2": 168.0,
+    "kurulu_kwp": 32.93,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        417703.0,
+        4552880.8
+       ],
+       [
+        417731.0,
+        4552880.8
+       ],
+       [
+        417731.0,
+        4552874.8
+       ],
+       [
+        417703.0,
+        4552874.8
+       ],
+       [
+        417703.0,
+        4552880.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 31,
+    "bina_id": 112,
+    "env_id": "w145342005",
+    "bina_adi": "E Blok",
+    "dizi_no": 1,
+    "modul_sayisi": 38,
+    "alan_m2": 140.0,
+    "kurulu_kwp": 15.65,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418975.0,
+        4553196.8
+       ],
+       [
+        418985.0,
+        4553196.8
+       ],
+       [
+        418985.0,
+        4553182.8
+       ],
+       [
+        418975.0,
+        4553182.8
+       ],
+       [
+        418975.0,
+        4553196.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 32,
+    "bina_id": 112,
+    "env_id": "w145342005",
+    "bina_adi": "E Blok",
+    "dizi_no": 2,
+    "modul_sayisi": 38,
+    "alan_m2": 140.0,
+    "kurulu_kwp": 15.65,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418971.0,
+        4553182.8
+       ],
+       [
+        418981.0,
+        4553182.8
+       ],
+       [
+        418981.0,
+        4553168.8
+       ],
+       [
+        418971.0,
+        4553168.8
+       ],
+       [
+        418971.0,
+        4553182.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 33,
+    "bina_id": 112,
+    "env_id": "w145342005",
+    "bina_adi": "E Blok",
+    "dizi_no": 3,
+    "modul_sayisi": 34,
+    "alan_m2": 130.0,
+    "kurulu_kwp": 14.0,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418967.0,
+        4553168.8
+       ],
+       [
+        418977.0,
+        4553168.8
+       ],
+       [
+        418977.0,
+        4553155.8
+       ],
+       [
+        418967.0,
+        4553155.8
+       ],
+       [
+        418967.0,
+        4553168.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 34,
+    "bina_id": 113,
+    "env_id": "w145342085",
+    "bina_adi": "C Blok",
+    "dizi_no": 1,
+    "modul_sayisi": 32,
+    "alan_m2": 150.7,
+    "kurulu_kwp": 13.17,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418953.0,
+        4553151.2
+       ],
+       [
+        418958.5,
+        4553151.2
+       ],
+       [
+        418958.5,
+        4553123.8
+       ],
+       [
+        418953.0,
+        4553123.8
+       ],
+       [
+        418953.0,
+        4553151.2
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 35,
+    "bina_id": 113,
+    "env_id": "w145342085",
+    "bina_adi": "C Blok",
+    "dizi_no": 2,
+    "modul_sayisi": 73,
+    "alan_m2": 337.5,
+    "kurulu_kwp": 30.03,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418951.0,
+        4553123.8
+       ],
+       [
+        418958.5,
+        4553123.8
+       ],
+       [
+        418958.5,
+        4553078.8
+       ],
+       [
+        418951.0,
+        4553078.8
+       ],
+       [
+        418951.0,
+        4553123.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 36,
+    "bina_id": 113,
+    "env_id": "w145342085",
+    "bina_adi": "C Blok",
+    "dizi_no": 3,
+    "modul_sayisi": 54,
+    "alan_m2": 250.0,
+    "kurulu_kwp": 22.22,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418958.0,
+        4553148.8
+       ],
+       [
+        418968.0,
+        4553148.8
+       ],
+       [
+        418968.0,
+        4553123.8
+       ],
+       [
+        418958.0,
+        4553123.8
+       ],
+       [
+        418958.0,
+        4553148.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 37,
+    "bina_id": 113,
+    "env_id": "w145342085",
+    "bina_adi": "C Blok",
+    "dizi_no": 4,
+    "modul_sayisi": 121,
+    "alan_m2": 562.5,
+    "kurulu_kwp": 49.78,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418957.5,
+        4553123.8
+       ],
+       [
+        418970.0,
+        4553123.8
+       ],
+       [
+        418970.0,
+        4553078.8
+       ],
+       [
+        418957.5,
+        4553078.8
+       ],
+       [
+        418957.5,
+        4553123.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 38,
+    "bina_id": 114,
+    "env_id": "w145342106",
+    "bina_adi": "B Blok",
+    "dizi_no": 1,
+    "modul_sayisi": 61,
+    "alan_m2": 208.6,
+    "kurulu_kwp": 25.1,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418945.5,
+        4553080.8
+       ],
+       [
+        418949.0,
+        4553080.8
+       ],
+       [
+        418949.0,
+        4553021.2
+       ],
+       [
+        418945.5,
+        4553021.2
+       ],
+       [
+        418945.5,
+        4553080.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 39,
+    "bina_id": 114,
+    "env_id": "w145342106",
+    "bina_adi": "B Blok",
+    "dizi_no": 2,
+    "modul_sayisi": 139,
+    "alan_m2": 476.0,
+    "kurulu_kwp": 57.2,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418950.0,
+        4553078.8
+       ],
+       [
+        418958.5,
+        4553078.8
+       ],
+       [
+        418958.5,
+        4553022.8
+       ],
+       [
+        418950.0,
+        4553022.8
+       ],
+       [
+        418950.0,
+        4553078.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 40,
+    "bina_id": 116,
+    "env_id": "w145398114",
+    "bina_adi": "Enerji Enstitüsü",
+    "dizi_no": 1,
+    "modul_sayisi": 36,
+    "alan_m2": 182.0,
+    "kurulu_kwp": 14.83,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418589.0,
+        4553013.8
+       ],
+       [
+        418602.0,
+        4553013.8
+       ],
+       [
+        418602.0,
+        4552999.8
+       ],
+       [
+        418589.0,
+        4552999.8
+       ],
+       [
+        418589.0,
+        4553013.8
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 41,
+    "bina_id": 116,
+    "env_id": "w145398114",
+    "bina_adi": "Enerji Enstitüsü",
+    "dizi_no": 2,
+    "modul_sayisi": 6,
+    "alan_m2": 28.0,
+    "kurulu_kwp": 2.47,
+    "kaynak": "panel_onay"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418592.5,
+        4552997.2
+       ],
+       [
+        418599.5,
+        4552997.2
+       ],
+       [
+        418599.5,
+        4552993.2
+       ],
+       [
+        418592.5,
+        4552993.2
+       ],
+       [
+        418592.5,
+        4552997.2
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "panel_id": 42,
+    "bina_id": 133,
+    "env_id": "w260418922",
+    "bina_adi": "ARI-4",
+    "dizi_no": 1,
+    "modul_sayisi": 128,
+    "alan_m2": 250.6,
+    "kurulu_kwp": 52.6,
+    "kaynak": "otomatik"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        418339.6,
+        4552979.5
+       ],
+       [
+        418350.0,
+        4552979.5
+       ],
+       [
+        418350.0,
+        4552955.4
+       ],
+       [
+        418339.6,
+        4552955.4
+       ],
+       [
+        418339.6,
+        4552979.5
+       ]
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

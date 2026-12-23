@@ -1,0 +1,112 @@
+[
+ {
+  "id": "r3324675",
+  "ad": "Maden Fakültesi",
+  "panel": 1389,
+  "kwp": 582.8,
+  "mwh": 682.1,
+  "alan": 3592.1,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.933
+ },
+ {
+  "id": "r3324674",
+  "ad": "Elektrik-Elektronik Fakültesi",
+  "panel": 674,
+  "kwp": 282.8,
+  "mwh": 336.1,
+  "alan": 2000.8,
+  "durum": "kontrol",
+  "gerekce": "1234 m² DSM bozulması (analizde çıkarılır)",
+  "dsm_bina_orani": 0.911
+ },
+ {
+  "id": "r19882604",
+  "ad": "İnşaat Fakültesi",
+  "panel": 1500,
+  "kwp": 614.2,
+  "mwh": 722.5,
+  "alan": 4315.6,
+  "durum": "kontrol",
+  "gerekce": "79 m² DSM bozulması (analizde çıkarılır)",
+  "dsm_bina_orani": 0.922
+ },
+ {
+  "id": "w145400643",
+  "ad": "Uçak ve Uzay Bilimleri Fakültesi",
+  "panel": 594,
+  "kwp": 243.2,
+  "mwh": 291.9,
+  "alan": 1576.1,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.842
+ },
+ {
+  "id": "r19951049",
+  "ad": "Fen-Edebiyat Fakültesi",
+  "panel": 1781,
+  "kwp": 729.3,
+  "mwh": 853.9,
+  "alan": 4639.7,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.939
+ },
+ {
+  "id": "r3324672",
+  "ad": "Kimya-Metalurji Fakültesi",
+  "panel": 260,
+  "kwp": 106.5,
+  "mwh": 123.3,
+  "alan": 879.5,
+  "durum": "kontrol",
+  "gerekce": "3090 m² DSM bozulması (analizde çıkarılır)",
+  "dsm_bina_orani": 0.776
+ },
+ {
+  "id": "w1157382425",
+  "ad": "Bilgisayar ve Bilişim Fakültesi",
+  "panel": 260,
+  "kwp": 106.6,
+  "mwh": 124.5,
+  "alan": 765.6,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.895
+ },
+ {
+  "id": "w230687436",
+  "ad": "Merkezî Derslik A",
+  "panel": 446,
+  "kwp": 182.6,
+  "mwh": 204.6,
+  "alan": 1533.2,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.989
+ },
+ {
+  "id": "w1456102517",
+  "ad": "Merkezî Derslik B",
+  "panel": 25,
+  "kwp": 10.4,
+  "mwh": 11.8,
+  "alan": 273.4,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.937
+ },
+ {
+  "id": "w1453653090",
+  "ad": "Merkezî Derslik C",
+  "panel": 381,
+  "kwp": 159.9,
+  "mwh": 186.8,
+  "alan": 1205.9,
+  "durum": "uygun",
+  "gerekce": "",
+  "dsm_bina_orani": 0.857
+ }
+]
