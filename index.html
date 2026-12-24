@@ -369,6 +369,39 @@ html,body{overflow-x:clip}
  nav{padding-right:env(safe-area-inset-right)}
  #rapor,#v-alt{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
 }
+/* ========== mobil: kaydırmaya bağlı sahneler yerine kendiliğinden oynayan sahneler ========== */
+.oto,.k3yuk{display:none}
+#k-izo.ilk img{width:100%;height:100%;object-fit:cover;object-position:80% 50%}
+.k3yuk{position:absolute;z-index:6;left:50%;top:14px;transform:translateX(-50%);font:inherit;font-size:13px;padding:9px 16px;border-radius:99px;border:1px solid var(--cizgi);background:rgba(var(--cam-rgb),.92);color:var(--ink);white-space:nowrap}
+.k3yuk.on{display:block}
+@media(max-width:860px),(orientation:landscape) and (max-height:500px){
+ #k-sahne,#l-sahne,#h-sahne,#a-sahne,#v-sahne{height:auto}
+ #k-sabit,#l-sabit,#h-sabit,#a-sabit,#v-sabit{position:relative;top:0}
+ .ilerleme,#a-ray{display:none!important}
+ .oto{position:absolute;z-index:7;left:12px;right:12px;bottom:10px;height:46px;display:flex;align-items:center;gap:2px;padding:0 16px 0 4px;border-radius:99px;background:rgba(var(--cam-rgb),.95);border:1px solid var(--cizgi)}
+ .oto button{flex:none;width:40px;height:44px;border:0;background:transparent;color:var(--ink);font:inherit;font-size:17px;padding:0;cursor:pointer}
+ .oto button:active{transform:scale(.92)}.oto .oyn{font-size:13px}
+ .oto .cub{flex:1;display:flex;gap:4px;margin-left:8px;height:44px;align-items:center}
+ .oto .cub i{flex:1;height:4px;border-radius:4px;background:rgba(var(--ink-rgb),.2);overflow:hidden}
+ .oto .cub i::after{content:"";display:block;height:100%;background:var(--vurgu);transform-origin:0 50%;transform:scaleX(var(--f,0))}
+ .bolunmus .adim,.bolunmus .yaprak{bottom:66px}
+ #a-sabit{padding-bottom:66px}
+ #giris .res img{object-position:82% 50%}#giris .perde{background:linear-gradient(0deg,rgba(13,15,16,.94) 0%,rgba(13,15,16,.8) 50%,rgba(13,15,16,.1) 82%)}
+}
+@media(max-width:860px) and (orientation:portrait){
+ .kapsul{gap:0;padding:4px}.kapsul button{padding:7px 9px;font-size:12.5px}.kapsul .ayrac{display:none}.kapsul button[data-z]{width:34px;min-width:34px;padding:7px 0}
+ #k-lej{left:12px!important;right:12px!important;justify-content:center;gap:10px;font-size:11px;padding:7px 8px;white-space:nowrap;top:12px}#k-lej .lj{gap:5px}
+ #m-sahnecik{margin-left:-22px}
+ .m-gunler .oy:not(#m-oyna),.m-gunler .ayrac{display:none}.m-gunler{gap:2px;overflow:visible}
+ #v-svg{bottom:72px}#h-svg{top:64px;height:calc(100% - 340px)}#h-kapsul input{width:84px;padding:8px 10px}
+}
+@media(orientation:landscape) and (max-height:500px){
+ .bolunmus .oto{right:auto;left:var(--ic);width:calc(var(--pan) - 2 * var(--ic))}
+ .bolunmus .adim{top:calc(50% - 30px);bottom:auto;max-height:calc(100% - 78px)}
+ .bolunmus .yaprak{bottom:10px}
+ #a-sabit{grid-template-columns:38% 1fr;grid-template-rows:1fr;gap:18px;padding-top:0}#a-harita{margin:10px 0}
+ #a-sabit .oto,#v-sabit .oto{right:auto;width:min(300px,38%)}#v-sabit .adim{top:calc(50% - 30px)}
+}
 </style>
 </head>
 <body>
@@ -376,9 +409,9 @@ html,body{overflow-x:clip}
 
 <!-- ================= ÖRNEK 1 ================= -->
 <section id="giris" aria-label="Açılış">
- <div class="res"><img src="img/izometrik_kampus.jpg" alt="İTÜ Ayazağa kampüsünün izometrik çizimi" fetchpriority="high"></div>
+ <div class="res"><picture><source media="(max-width:860px)" srcset="img/izometrik_kampus_m.webp"><img src="img/izometrik_kampus.webp" alt="İTÜ Ayazağa kampüsünün izometrik çizimi" fetchpriority="high"></picture></div>
  <div class="bulut b1"></div><div class="bulut b2"></div><div class="isik"></div><div class="perde"></div>
- <div class="yazi"><div class="ust">İTÜ Ayazağa · GEO 403</div><h1>Kampüsün çatıları,<br>güneşe yeniden bakıyor.</h1>
+ <div class="yazi"><div class="ust">İTÜ Ayazağa Yerleşkesi</div><h1>Kampüsün çatıları,<br>güneşe yeniden bakıyor.</h1>
   <p><span class="bsay">159</span> çatı; İHA yükseklik modeli, Landsat yüzey sıcaklığı ve güneş geometrisiyle tek tek ölçüldü. Aşağıda yedi adımda: elimizde ne vardı, nasıl işledik, neye vardık.</p>
   <a class="asagi" href="#o4">Kaydırarak başla ↓</a></div>
  <div class="kaynak">Çizim: <a href="https://isometricistanbul.com/?lat=41.1052&amp;lng=29.0225&amp;zoom=16.5" target="_blank" rel="noopener">İzometrik İstanbul</a> · Yahya Bedirhan Pak · kaynak model 3B İstanbul © İBB</div>
@@ -393,7 +426,8 @@ html,body{overflow-x:clip}
 <section id="k-sahne">
  <div id="k-sabit" class="bolunmus">
   <div id="k-kap" class="sahnecik"><div class="yukleniyor">Minyatür kuruluyor…</div></div>
-  <div id="k-izo" aria-hidden="true"><img src="img/izometrik_kampus.jpg" alt="" decoding="async"></div>
+  <div id="k-izo" class="ilk" aria-hidden="true"><picture><source media="(max-width:860px)" srcset="img/izometrik_kampus_m.webp"><img src="img/izometrik_kampus.webp" alt="" decoding="async"></picture></div>
+  <button class="k3yuk on" id="k3yuk" disabled>3B model yükleniyor…</button>
   <div id="k-adimlar"></div>
   <div class="ilerleme" id="k-ilerleme"></div>
   <div class="ipucu">Sürükle, döndür, binaya dokun</div>
@@ -428,7 +462,7 @@ html,body{overflow-x:clip}
 <header class="ornek" id="o6">
  <div class="no">03 · Yöntem · Çatı analizi</div>
  <h2>Çatıdan panele,<br>on dört adımda.</h2>
- <p>Seçili binanın İHA görüntüsü ekrana sabitlenir; her adım haritaya tek bir katman ekler. Aynı akış her binaya ayrı ayrı uygulandı. Üstteki raya dokunarak bir adıma atlayabilirsin.</p>
+ <p>Seçili binanın İHA görüntüsü ekrana sabitlenir; her adım haritaya tek bir katman ekler. Aynı akış her binaya ayrı ayrı uygulandı. İlerleme çubuğuna dokunarak bir adıma atlayabilirsin.</p>
  <ul><li>14 adım = 14 katman</li><li>Binanın gerçek ara çıktıları</li><li>Bina seçilebilir</li></ul>
 </header>
 <section id="a-sahne">
@@ -446,7 +480,7 @@ html,body{overflow-x:clip}
 <header class="ornek" id="o2">
  <div class="no">04 · Yöntem · Güneş ve gölge</div>
  <h2>Bir gün boyunca<br>çatının üstünde güneş.</h2>
- <p>Güneş seçilen günde sabahtan akşama kendiliğinden döner; gölge 5 dakikalık adımlarla panellerin üstünde yürür, anlık güç ve gün toplamı yanında akar. Maketi döndürebilir, durdurup ileri–geri sarabilir, mevsimi değiştirebilirsin.</p>
+ <p>Güneş seçilen günde sabahtan akşama kendiliğinden döner; gölge 5 dakikalık adımlarla panellerin üstünde yürür, anlık güç ve gün toplamı yanında akar. Maket kendiliğinden döner; durdurabilir, mevsimi ve binayı değiştirebilirsin.</p>
  <ul><li>5 dakikalık güneş konumu</li><li>Panel başına gölge</li><li>Dört mevsim günü</li><li>Bina seçilebilir</li></ul>
 </header>
 <section id="m-sahne">
@@ -472,7 +506,7 @@ html,body{overflow-x:clip}
 <header class="ornek" id="o1">
  <div class="no">05 · Sonuç · Karar haritası</div>
  <h2>Hangi çatıya<br>ne yapılmalı?</h2>
- <p>Çatı sıcaklığı, alanı ve kurulabilir güç tek kural setinde birleşince her bina üç sınıftan birine düşer. Kaydırdıkça harita sınıflara ve en güçlü çatıya uçar; sonunda serbest kalır: filtrele, ara, bir binaya dokun.</p>
+ <p>Çatı sıcaklığı, alanı ve kurulabilir güç tek kural setinde birleşince her bina üç sınıftan birine düşer. Harita sırayla sınıflara ve en güçlü çatıya uçar; sonunda serbest kalır: filtrele, ara, bir binaya dokun.</p>
  <ul><li><span class="nokta" style="background:var(--c1)"></span>Mevcut GES</li><li><span class="nokta" style="background:var(--c2)"></span>Biosolar adayı</li><li><span class="nokta" style="background:var(--c3)"></span>Standart GES</li><li><span class="bsay">159</span> bina</li></ul>
 </header>
 <section id="h-sahne">
@@ -508,7 +542,7 @@ html,body{overflow-x:clip}
 <header class="ornek" id="o7">
  <div class="no">07 · Teslim · Veri modeli</div>
  <h2>Altı tablo,<br>tek bir bina anahtarı.</h2>
- <p>Bütün sonuçlar bir PostGIS veritabanında. Kaydırdıkça tablolar sırayla öne çıkar ve her birinden gerçek bir kayıt okunur; ardından üç sorgu ve indirilebilir dosyalar gelir.</p>
+ <p>Bütün sonuçlar bir PostGIS veritabanında. Tablolar sırayla öne çıkar ve her birinden gerçek bir kayıt okunur; ardından üç sorgu ve indirilebilir dosyalar gelir.</p>
  <ul><li>PostgreSQL / PostGIS</li><li>EPSG:5254</li><li>GeoPackage · GeoJSON · CSV</li></ul>
 </header>
 <section id="v-sahne">
@@ -536,16 +570,27 @@ html,body{overflow-x:clip}
  </div></div>
 </section>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
-<script src="uc_ortak.js"></script>
-<script src="maket.js"></script>
 <script src="veri.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const tr=(v,d=0)=>Number(v).toLocaleString("tr-TR",{minimumFractionDigits:d,maximumFractionDigits:d});
 const RENK={1:"var(--c1)",2:"var(--c2)",3:"var(--c3)"},SINIF={1:"Mevcut GES + yeşil çatı",2:"Biosolar adayı",3:"Standart GES / pasif soğutma"};
-const sahneIlerleme=el=>{const r=el.getBoundingClientRect(),h=el.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/h))};
+const sahneIlerleme=el=>{const o=MOB()&&OTO[el.id];if(o)return (o.i+.02+Math.min(1,o.f)*.95)/o.sure.length;const r=el.getBoundingClientRect(),h=el.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/h))};
+/* mobil: sahneler kaydırmayla değil süreyle ilerler. sure: adım başına saniye; 0 = burada dur (serbest gezinti) */
+const MOB=()=>matchMedia("(max-width:860px),(orientation:landscape) and (max-height:500px)").matches;
+const OTO={};
+const otoKur=(ad,sure,ciz,hazir=()=>true)=>{const s=$(`#${ad}-sahne`),e=document.createElement("div"),o=OTO[s.id]={sure,i:0,f:0,ic:false,oyna:!matchMedia("(prefers-reduced-motion:reduce)").matches};
+ e.className="oto";e.innerHTML=`<button data-y="-1" aria-label="Önceki adım">‹</button><button data-y="0" class="oyn"></button><button data-y="1" aria-label="Sonraki adım">›</button><span class="cub">${sure.map(()=>"<i></i>").join("")}</span>`;
+ $(`#${ad}-sabit`).appendChild(e);const cb=[...e.querySelectorAll("i")],oy=e.querySelector(".oyn"),n=sure.length;
+ const yaz=()=>{const d=!sure[o.i];cb.forEach((c,j)=>c.style.setProperty("--f",j<o.i||j===o.i&&d?1:j===o.i?Math.min(1,o.f).toFixed(3):0));const t=d?"↻":o.oyna?"❚❚":"▶";if(oy.textContent!==t){oy.textContent=t;oy.setAttribute("aria-label",d?"Baştan oynat":o.oyna?"Durdur":"Oynat")}};
+ const git=i=>{o.i=(i+n)%n;o.f=0;yaz();ciz()};
+ e.onclick=x=>{const b=x.target.closest("button"),c=x.target.closest(".cub i");if(c)return git(cb.indexOf(c));if(!b)return;const y=+b.dataset.y;if(y)return git(o.i+y);if(!sure[o.i]){o.oyna=true;return git(0)}o.oyna=!o.oyna;yaz()};
+ new IntersectionObserver(g=>{o.ic=g[0].isIntersecting},{threshold:.4}).observe($(`#${ad}-sabit`));
+ let son=performance.now();(function ak(t){requestAnimationFrame(ak);const dt=Math.min(.5,(t-son)/1000);son=t;if(!o.ic||!o.oyna||!sure[o.i]||!MOB()||!hazir())return;
+  o.f+=dt/sure[o.i];if(o.f>=1)return git(o.i+1);yaz();ciz()})(son);yaz()};
+/* betikler: bağlantı koparsa artan aralıkla yeniden denenir */
+const yukle=(u,n=5,b=600)=>new Promise((ok,red)=>{const s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=()=>{s.remove();n>1?setTimeout(()=>yukle(u,n-1,b*2).then(ok,red),b):red(new Error("bağlantı kurulamadı"))};document.head.appendChild(s)});
+let ucP=null;const ucHazir=()=>ucP||=(async()=>{for(const u of ["lib/three.min.js","lib/OrbitControls.js","uc_ortak.js","maket.js"])await yukle(""+u)})().catch(e=>{ucP=null;throw e});
 
 (async()=>{
 const al=(k,u)=>window.__ORN?Promise.resolve(window.__ORN[k]):fetch(u).then(r=>r.json());
@@ -605,8 +650,7 @@ $("#h-ara").addEventListener("input",()=>{boya();const q=$("#h-ara").value.trim(
 /* ================= ÖRNEK 2 ================= */
 /* ---- ortak bina seçici: Örnek 2, 4 ve 5 aynı seçili binayı kullanır */
 const SEC=window.__ORN?.SECILI||["r3324675"],BD=Object.fromEntries(B.map(b=>[b.env_id,b]));
-const binaAl=id=>window.__BINA?.[id]?Promise.resolve(window.__BINA[id]):new Promise((ok,red)=>{const s=document.createElement("script");s.src=`bina/${id}.js`;
- s.onload=()=>window.__BINA?.[id]?ok(window.__BINA[id]):red(new Error(id));s.onerror=()=>red(new Error(`bina/${id}.js yüklenemedi`));document.head.appendChild(s)});
+const binaAl=id=>window.__BINA?.[id]?Promise.resolve(window.__BINA[id]):yukle(`bina/${id}.js`).then(()=>window.__BINA?.[id]||Promise.reject(new Error(id)));
 let secId=SEC[0];const binaDinle=[];
 const bsecYaz=()=>$$(".bsec").forEach(b=>{const x=BD[secId];b.textContent=`${x.ad} · ${tr(x.yeni_panel_sayisi)} panel`});
 async function binaSec(id){secId=id;bsecYaz();const v=await binaAl(id);if(id!==secId)return;binaDinle.forEach(f=>f(v,id))}
@@ -636,14 +680,14 @@ function maketCiz(){if(!V)return;const g=V.gunes.gunler[gi],k=g.k;mFr=(mFr%k.len
 const kap=$("#m-kap");
 async function maketYenile(){if(!V||!mGor)return;const no=++mNo;if(mk){mk.sil();mk=null}
  kap.innerHTML=`<div class="yukleniyor">${V.ad} maketi kuruluyor…</div>`;
- try{const m=await maketKur(kap,V,{tur:false,orto:V._orto||`bina/${V.env_id}/orto.jpg`,osm:"osm_izleri.json"});
-  if(no!==mNo){m.sil();return}kap.querySelector(".yukleniyor")?.remove();mk=m;mk.panel(true);mk.boyut();sonFr=-1;maketCiz()}
+ try{await ucHazir();const m=await maketKur(kap,V,{tur:mOyna,sigdir:MOB(),orto:V._orto||`bina/${V.env_id}/orto.jpg`,osm:"osm_izleri.json"});
+  if(no!==mNo){m.sil();return}kap.querySelector(".yukleniyor")?.remove();mk=m;mk.goster(mIcinde);mk.panel(true);mk.boyut();sonFr=-1;maketCiz()}
  catch(e){if(no===mNo)kap.innerHTML=`<div class="yukleniyor">Maket yüklenemedi: ${e.message}</div>`}}
 binaDinle.push(v=>{V=v;gunlerYaz();sonFr=-1;maketCiz();maketYenile()});
 new IntersectionObserver((g,o)=>{if(!g[0].isIntersecting)return;o.disconnect();mGor=true;maketYenile()},{rootMargin:"400px"}).observe($("#m-sahne"));
-new IntersectionObserver(g=>{mIcinde=g[0].isIntersecting},{threshold:.15}).observe($("#m-sahne"));
+new IntersectionObserver(g=>{mIcinde=g[0].isIntersecting;mk?.goster(mIcinde)},{threshold:.15}).observe($("#m-sahne"));
 // gün kendiliğinden akar (≈ 1 saat / 1,6 sn); kullanıcı yalnızca durdurur, ileri–geri sarar, mevsim seçer, maketi döndürür
-const mOynaYaz=()=>{const b=$("#m-oyna");b.textContent=mOyna?"❚❚":"▶";b.setAttribute("aria-label",mOyna?"Durdur":"Oynat")};
+const mOynaYaz=()=>{const b=$("#m-oyna");b.textContent=mOyna?"❚❚":"▶";b.setAttribute("aria-label",mOyna?"Durdur":"Oynat");mk?.tur(mOyna)};
 $$(".m-gunler .oy").forEach(b=>b.onclick=()=>{const a=+b.dataset.a;if(!a)mOyna=!mOyna;else{mOyna=false;mFr=Math.floor(mFr)+a*6}mOynaYaz();maketCiz()});
 {let son=performance.now();(function ak(t){requestAnimationFrame(ak);const dt=Math.min(.1,(t-son)/1000);son=t;if(!mOyna||!mIcinde||!V)return;mFr+=dt*7.5;maketCiz()})(son)}
 if(matchMedia("(prefers-reduced-motion:reduce)").matches){mOyna=false;mOynaYaz()}
@@ -771,8 +815,8 @@ const K3=window.__ORN?.K3,KB=K3?K3.bin:[];
 const MW="<small style='font-size:.34em;letter-spacing:0;margin-left:.25em'>";
 const TZ=K3?.temiz||{};
 const KA=[
- {k:"İTÜ Ayazağa Yerleşkesi",n:"170"+MW+"hektar</small>",p:`1,7 km², yaklaşık 238 futbol sahası. <em>Bunun ${tr(B.reduce((s,b)=>s+(b.cati_alani_m2||0),0)/1e4,1)} hektarı ölçtüğümüz ${tr(B.length)} binanın çatısı. Kaydır: kuşbakışı çizimden kampüs sınırına inelim.</em>`,acilis:true},   // karşılama: İzometrik İstanbul çizimi → kampüs sınırına kırpılan 3B maket (alan: OSM relation 21896662, Ayazağa parçası 169,7 ha)
- {k:"21 Haziran",n:"06:00",p:`Güneş kampüsün üstünden geçiyor. <em>Kaydırdıkça gölgeler çatılarda döner.</em>`},
+ {k:"İTÜ Ayazağa Yerleşkesi",n:"170"+MW+"hektar</small>",p:`1,7 km², yaklaşık 238 futbol sahası. <em>Bunun ${tr(B.reduce((s,b)=>s+(b.cati_alani_m2||0),0)/1e4,1)} hektarı ölçtüğümüz ${tr(B.length)} binanın çatısı. Kuşbakışı çizimden kampüs sınırına iniyoruz.</em>`,acilis:true},   // karşılama: İzometrik İstanbul çizimi → kampüs sınırına kırpılan 3B maket (alan: OSM relation 21896662, Ayazağa parçası 169,7 ha)
+ {k:"21 Haziran",n:"06:00",p:`Güneş kampüsün üstünden geçiyor. <em>Gölgeler gün boyu çatılarda döner.</em>`},
  {k:"Paneller",n:"",p:""},
  {k:"Gece",n:tr(T.yillik_toplam_mwh,0)+MW+"MWh/yıl</small>",p:`bir yılda bu çatılardan. <em>${tr(T.yeni_toplam_panel)} panel karanlıkta parlıyor, pencereler yanıyor.</em>`},
  {k:"Şimdi sen gez",n:"",p:`Sürükle, döndür. <em>Bir binaya dokun; kapsülden gündüz, ısı ve gece arasında geç.</em>`,gez:true}];
@@ -783,7 +827,7 @@ $("#l-adimlar").innerHTML=LN.map(a=>`<div class="adim"><div class="k">${a.k}</di
 $("#l-ilerleme").innerHTML=LN.map(()=>"<i></i>").join("");
 if(K3){$("#l-r").textContent=tr(K3.lstKal[2],3);$("#l-aralik").textContent=`${tr(K3.lstKal[1],1)}–${tr(K3.lstKal[0]+K3.lstKal[1],1)} °C · yaz öğle ort.`}
 const ISO=Math.atan(1/Math.SQRT2);   // gerçek izometri: 35,26° yükseklik
-const k3=(()=>{
+let k3=null;const k3Kur=()=>{
  if(!K3||!window.THREE){$("#k-kap").innerHTML=`<div class="yukleniyor">3B kütüphanesi yüklenemedi (internet gerekir).</div>`;return null}
  let hazir=false,bekleyen=null,kaynak="k",no=-1,panelAcik=true,serbest=false,gor=false,kirli=3,golgeKirli=true;
  const R=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:"high-performance"});
@@ -791,12 +835,12 @@ const k3=(()=>{
  R.shadowMap.enabled=true;R.shadowMap.autoUpdate=false;R.shadowMap.type=THREE.PCFSoftShadowMap;
  const sc=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1,1,1,-1,1,9000);
  const hemi=new THREE.HemisphereLight(0xf4f1ea,0x2e3236,.6),gun=new THREE.DirectionalLight(0xfff4e6,1.0);sc.add(hemi,gun,gun.target);
- gun.castShadow=true;gun.shadow.mapSize.set(2048,2048);Object.assign(gun.shadow.camera,{left:-1150,right:1150,top:1150,bottom:-1150,near:10,far:5000});gun.shadow.bias=-.0004;gun.shadow.normalBias=.6;
+ gun.castShadow=true;gun.shadow.mapSize.setScalar(MOB()?1024:2048);Object.assign(gun.shadow.camera,{left:-1150,right:1150,top:1150,bottom:-1150,near:10,far:5000});gun.shadow.bias=-.0004;gun.shadow.normalBias=.6;
  const [kx0,kz0,kx1,kz1]=K3.kutu,UV=(x,z)=>[(x-kx0)/(kx1-kx0),1-(z-kz0)/(kz1-kz0)];
  const ac=s=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u.buffer};
  const acGz=async s=>new Response(new Blob([ac(s)]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
- const doku=u=>{const t=new THREE.TextureLoader().load(u,()=>{kirli=3});t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t};
- const ORTO=doku(K3.orto),LST=doku(K3.lst);
+ const doku=(u,n=4)=>{const t=new THREE.TextureLoader().load(u,()=>{kirli=3},undefined,()=>n&&setTimeout(()=>{const y=new THREE.ImageLoader();y.load(u,i=>{t.image=i;t.needsUpdate=true;kirli=3},undefined,()=>0)},1500));t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t};
+ const ORTO=doku(MOB()&&K3.ortoM||K3.orto),LST=doku(K3.lst);
  // ortak gölgelendirici eki: ortofoto ↔ ısı (uKar), gece (uGece), maket yükselişi (uRise), cephe pencereleri (duvar)
  const U={map2:{value:LST},uKar:{value:0},uGece:{value:0},uRise:{value:0}};
  const karisik=(mat,{rise=false,cephe=false}={})=>{mat.onBeforeCompile=s=>{Object.assign(s.uniforms,U);
@@ -885,7 +929,7 @@ const k3=(()=>{
   const ag=new THREE.BufferGeometry();ag.setAttribute("position",new THREE.Float32BufferAttribute(AP,3));ag.setAttribute("uv",new THREE.Float32BufferAttribute(AU,2));ag.setAttribute("color",new THREE.Float32BufferAttribute(AC,3));
   ag.setAttribute("zem",new THREE.Float32BufferAttribute(AZ,1));ag.setAttribute("duvar",new THREE.Float32BufferAttribute(AW,1));ag.setIndex(AI);ag.computeVertexNormals();
   const am=new THREE.Mesh(ag,agacMat);am.castShadow=am.receiveShadow=true;sc.add(am);
-  hazir=true;$$(".sahnecik .yukleniyor").forEach(e=>e.remove());golgeKirli=true;kirli=3;if(bekleyen){const [kn,n,f]=bekleyen;no=-1;api.adim(kn,n,f)}
+  hazir=true;$("#k3yuk").classList.remove("on");$$(".sahnecik .yukleniyor").forEach(e=>e.remove());golgeKirli=true;kirli=3;if(bekleyen){const [kn,n,f]=bekleyen;no=-1;api.adim(kn,n,f)}
  })().catch(e=>{const y=$("#k-kap .yukleniyor");y&&(y.textContent="Minyatür kurulamadı: "+e.message)});
  // kamera: hedef (3) + yön, yükseklik açısı, görüş yarı-yüksekliği → eksen başına kritik sönümlü yay
  const OC=new THREE.OrbitControls(cam,R.domElement);if(matchMedia("(pointer:coarse)").matches)R.domElement.style.touchAction="pan-y";OC.enableDamping=true;OC.enableZoom=false;OC.enablePan=false;OC.enabled=false;OC.maxPolarAngle=1.3;OC.minPolarAngle=.25;
@@ -897,9 +941,9 @@ const k3=(()=>{
  const IM=[[1.59255, 0.0168, 1701.13588], [-0.05496, 1.2741, 796.32007]],IAZ=-.01,IEL=.93,IY=30,izo=$("#k-izo"),izoImg=$("#k-izo img");let izoF=0;
  const [scx,scy]=(([a,b,c,d])=>[(a+c)/2,(b+d)/2])(D.parametreler.kampus_sinir),SR=SN.features[0].geometry.coordinates[0].map(([E,N])=>[E-scx,scy-N]);
  const imgDun=(u,v)=>{const [[a,b,c],[d,e,f]]=IM,det=a*e-b*d;u-=c;v-=f;return [(e*u-b*v)/det,(-d*u+a*v)/det]};
- const izoKam=f=>{const W=Math.max(1,R.domElement.clientWidth),H=Math.max(1,R.domElement.clientHeight),k=Math.max(W/2400,H/1600)*1.04,zm=H/(2*Math.hypot(IM[0][0],IM[1][0])*k),[cx,cz]=imgDun(1200,800);
-  const s=Math.min(1,Math.max(0,(f-.42)/.58)),e=s*s*(3-2*s),S=[cx,IY,cz,IAZ,IEL,zm],E=[0,40,0,AZ0,TEPE,sigZ()];kh.splice(0,6,...S.map((v,i)=>v+(E[i]-v)*e));kirli=Math.max(kirli,2)};
- const izoBoya=()=>{if(kaynak!=="k"||no!==0){izo.classList.add("yok");return}izo.classList.remove("yok");
+ const izoKam=f=>{const W=Math.max(1,R.domElement.clientWidth),H=Math.max(1,R.domElement.clientHeight),k=Math.max(W/2400,H/1600)*1.04,zm=H/(2*Math.hypot(IM[0][0],IM[1][0])*k),[cx,cz]=imgDun(MOB()?Math.max(1200,Math.min(1640,2380-W/2/k)):1200,800);
+  const s=Math.min(1,Math.max(0,(f-.42)/.58)),e=s*s*(3-2*s),S=[cx,IY,cz,IAZ,IEL,zm],E=MOB()?sigKam(0,AZD(),TEPE):[0,40,0,AZ0,TEPE,sigZ()];kh.splice(0,6,...S.map((v,i)=>v+(E[i]-v)*e));kirli=Math.max(kirli,2)};
+ const izoBoya=()=>{if(kaynak!=="k"||no!==0){izo.classList.add("yok");return}izo.classList.remove("yok","ilk");
   const sm=(a,b)=>{const s=Math.min(1,Math.max(0,(izoF-a)/(b-a)));return s*s*(3-2*s)},kir=sm(.1,.42),op=1-sm(.44,.7);izo.style.opacity=op.toFixed(3);
   // görsel → ekran afini: üç dünya noktasının ikisinde de yeri bilinir
   const P=[[0,0],[600,0],[0,600]].map(([x,z])=>[[IM[0][0]*x+IM[0][1]*z+IM[0][2],IM[1][0]*x+IM[1][1]*z+IM[1][2]],ekranda(x,IY,z)]);
@@ -910,6 +954,17 @@ const k3=(()=>{
   const q=SR.map(([x,z])=>ekranda(x,IY,z)),mx=q.reduce((s,p)=>s+p[0],0)/q.length,my=q.reduce((s,p)=>s+p[1],0)/q.length,g=1+5*(1-kir);
   izo.style.clipPath=`polygon(${q.map(([x,y])=>`${(mx+(x-mx)*g).toFixed(1)}px ${(my+(y-my)*g).toFixed(1)}px`).join(",")})`};
  const sigZ=()=>{const a=R.domElement.width/Math.max(1,R.domElement.height);return Math.max(1180/2,1881/2/a)*1.17};
+ // mobil: kampüs sınırı, üst çubuk ile alt kart arasında kalan boş alana tam sığdırılır (dikey ekranda uzun eksen dikey durur)
+ const bosluk=n=>{const W=Math.max(1,R.domElement.clientWidth),H=Math.max(1,R.domElement.clientHeight),yat=W>H,gez=kaynak==="k"&&!!KA[n]?.gez,sb=$(kaynak==="k"?"#k-sabit":"#l-sabit");
+  const kart=$$(`#${kaynak}-adimlar .adim`)[n],pan=yat?parseFloat(getComputedStyle(sb).getPropertyValue("--pan"))||sb.clientWidth*.4:0;
+  return {W,H,ust:gez?(yat?64:112):n===0&&kaynak==="k"?16:56,alt:yat?12:66+(kart?kart.offsetHeight:150)+12,sol:yat&&kaynak==="k"?(sb.querySelector(".adim")?.getBoundingClientRect().right||pan)+18:12,sag:12}};
+ const AZD=()=>R.domElement.clientWidth<R.domElement.clientHeight?AZ0+Math.PI/2:AZ0;
+ // dünya noktası, boş alanın ortasına gelsin
+ const ortala=(p,az,el,zm,b)=>{const k=2*zm/b.H,du=-(b.sol-b.sag)/2*k,dw=-(b.ust-b.alt)/2*k/Math.sin(el);return [p[0]+du*Math.cos(az)+dw*Math.sin(az),p[1],p[2]-du*Math.sin(az)+dw*Math.cos(az),az,el,zm]};
+ const sigKam=(n,az,el)=>{const b=bosluk(n),se=Math.sin(el),ce=Math.cos(el);let u0=1e9,u1=-1e9,v0=1e9,v1=-1e9;
+  SR.forEach(([x,z])=>{const u=x*Math.cos(az)-z*Math.sin(az),v=-(x*Math.sin(az)+z*Math.cos(az))*se+40*ce;u0=Math.min(u0,u);u1=Math.max(u1,u);v0=Math.min(v0,v-60*ce);v1=Math.max(v1,v+30*ce)});
+  const k=Math.max((u1-u0)/Math.max(60,b.W-b.sol-b.sag),(v1-v0)/Math.max(60,b.H-b.ust-b.alt)),u=(u0+u1)/2,w=(40*ce-(v0+v1)/2)/se;
+  return ortala([u*Math.cos(az)+w*Math.sin(az),40,-u*Math.sin(az)+w*Math.cos(az)],az,el,k*b.H/2,b)};
  const kayF=()=>matchMedia("(max-width:860px)").matches?0:Math.min(500,Math.max(340,innerWidth*.29))/Math.max(1,R.domElement.clientWidth);
  const kamKur=()=>{const [tx,ty,tz,az,el,zm,kf]=kv,a=R.domElement.width/Math.max(1,R.domElement.height),of=kf*zm*a;cam.left=-zm*a-of;cam.right=zm*a-of;cam.top=zm;cam.bottom=-zm;cam.updateProjectionMatrix();
   cam.position.set(tx+Math.sin(az)*Math.cos(el)*4000,ty+Math.sin(el)*4000,tz+Math.cos(az)*Math.cos(el)*4000);OC.target.set(tx,ty,tz);cam.lookAt(OC.target)};
@@ -921,7 +976,7 @@ const k3=(()=>{
  const yaprakK=bi=>{const y=$("#k-yaprak");vurgula(bi);if(bi==null){y.classList.remove("on");return}const b=KB[bi],d=BD[b.id]||{};
   $("#k-yic").innerHTML=`<div class="sinif" style="color:${RENK[b.k]}">${SINIF[b.k]}</div><h3>${/^[wr]\d+$|^dsm_/.test(b.ad)?`Adsız bina <small style="font:13px var(--font);color:var(--ink3)">${b.ad}</small>`:b.ad}</h3><dl><dt>Yükseklik</dt><dd>${tr(b.h1-b.h0,1)} m</dd><dt>Yeni panel</dt><dd>${tr(d.yeni_panel_sayisi||0)}</dd><dt>Mevcut GES</dt><dd>${(MGB.find(q=>q.id===b.id)||{}).n?tr(MGB.find(q=>q.id===b.id).n)+" panel":"yok"}</dd>
    <dt>Yıllık üretim</dt><dd>${tr(d.yillik_uretim_mwh||0,1)} MWh</dd><dt>Çatı yüzeyi · yaz öğle ort.</dt><dd>${d.lst_ort_c?tr(d.lst_ort_c,1)+" °C":"–"}</dd></dl><p class="oneri">${d.oneri||""}</p>`;
-  y.classList.add("on");serbest=false;const [x,h,z,s]=binaMerkez(bi);kh.splice(0,6,x,h,z,kv[3],Math.max(.55,kv[4]),Math.max(90,s*.9))};
+  y.classList.add("on");serbest=false;const [x,h,z,s]=binaMerkez(bi);if(MOB()){const b={...bosluk(no)},el=Math.max(.55,kv[4]);if(b.W<b.H)b.alt=66+y.offsetHeight;else b.sag=y.offsetWidth+20;kh.splice(0,6,...ortala([x,h,z],kv[3],el,Math.max(110,s*.7*Math.max(b.H/(b.H-b.ust-b.alt),b.H/(b.W-b.sol-b.sag))),b));return}kh.splice(0,6,x,h,z,kv[3],Math.max(.55,kv[4]),Math.max(90,s*.9))};
  $("#k-yaprak .kapat").onclick=()=>yaprakK(null);
  const ray=new THREE.Raycaster(),fare=new THREE.Vector2();let bas=null;
  R.domElement.addEventListener("pointerdown",e=>{bas=[e.clientX,e.clientY]});
@@ -937,7 +992,7 @@ const k3=(()=>{
  // tuval: hangi bölüm görünürse onun kabına taşınır (tek WebGL bağlamı)
  const boyut=()=>{const k=R.domElement.parentElement;if(!k)return;const w=k.clientWidth,h=k.clientHeight;if(w&&h){R.setSize(w,h);kirli=3}};
  const bagla=kap=>{if(R.domElement.parentElement!==kap){kap.appendChild(R.domElement);boyut()}};
- bagla($("#k-kap"));addEventListener("resize",boyut);
+ bagla($("#k-kap"));let gen0=innerWidth;addEventListener("resize",()=>{boyut();if(MOB()&&innerWidth!==gen0){gen0=innerWidth;no=-1;k3Kaydir()}});
  const ekran=new THREE.Vector3(),ekranda=(x,y,z)=>{ekran.set(x,y,z).project(cam);return [(ekran.x+1)/2*R.domElement.clientWidth,(1-ekran.y)/2*R.domElement.clientHeight]};
  let sonra=null,son=performance.now();
  (function kare(t){requestAnimationFrame(kare);const dt=Math.min(.1,(t-son)/1000);son=t;if(!gor)return;
@@ -963,6 +1018,8 @@ const k3=(()=>{
  const go=new IntersectionObserver(gorKontrol,{rootMargin:"200px"});go.observe($("#k-sahne"));go.observe($("#l-sahne"));
  const kKam=n=>{const bi=KB.findIndex(b=>b.id===secId);
   if(n===0){izoKam(izoF);kh[6]=0;vurgula(null);return}
+  if(MOB()){const d=AZD();kh[6]=0;vurgula(n===2?bi:null);if(n===2){if(bi>=0){const [x,h,z,s]=binaMerkez(bi),b=bosluk(2);kh.splice(0,6,...ortala([x,h,z],Math.PI/4+.25,.68,Math.max(110,s*.62*Math.max(b.H/(b.H-b.ust-b.alt),b.H/(b.W-b.sol-b.sag))),b))}return}
+   kh.splice(0,6,...sigKam(n,...[0,[d+.12,.85],0,[d-.12,.8],[d,1.02]][n]));return}
   const kam=[[0,40,0,AZ0,TEPE,sigZ()],[0,40,0,Math.PI/4+.45,.62,640],null,[0,40,0,Math.PI/4-.5,.52,660],[0,40,0,Math.PI/4,ISO,700]][n];
   if(kam)kh.splice(0,6,...kam);else if(bi>=0){const [x,h,z,s]=binaMerkez(bi);kh.splice(0,6,x,h,z,Math.PI/4+.25,.68,Math.max(110,s*1.05))}
   kh[6]=n===0?0:kayF();vurgula(n===2?bi:null)};
@@ -970,21 +1027,22 @@ const k3=(()=>{
   adim(kn,n,f){if(!hazir)bekleyen=[kn,n,f];
    if(kn!==kaynak){kaynak=kn;no=-1;bagla($(kn==="k"?"#k-kap":"#l-kap"));sonra=kn==="l"?lOk:null}
    if(kn==="k"&&n===0){izoF=f;if(no===0)izoKam(f)}   // karşılama: çizim → kırpılan sınır → dönen maket
-   if(kn==="k"&&n===1){const s=5.6+f*14.5;if(Math.abs(s-saat)>.02){saat=s;kirli=Math.max(kirli,1)}$$("#k-adimlar .adim")[1].querySelector(".n").textContent=`${String(Math.floor(saat)).padStart(2,"0")}:${String(Math.floor(saat%1*60/5)*5).padStart(2,"0")}`}
+   if(kn==="k"&&n===1){const s=5.6+f*14.5;if(Math.abs(s-saat)>(MOB()?.1:.02)){saat=s;kirli=Math.max(kirli,1)}$$("#k-adimlar .adim")[1].querySelector(".n").textContent=`${String(Math.floor(saat)).padStart(2,"0")}:${String(Math.floor(saat%1*60/5)*5).padStart(2,"0")}`}
    if(n===no)return;no=n;kirli=3;
    const kok=kn==="k"?"#k":"#l";
    $$(kok+"-adimlar .adim").forEach((e,i)=>e.classList.toggle("on",i===n));$$(kok+"-ilerleme i").forEach((e,i)=>e.classList.toggle("on",i===n));
    if(kn==="k"){const a=KA[n],sb=$("#k-sabit");sb.classList.toggle("gez",!!a.gez);sb.classList.toggle("acilis",!!a.acilis);OC.enabled=!!a.gez;serbest=false;if(!a.gez)yaprakK(null);
     hd.rise=1;modKur(n===3?"gece":"gun");hd.pan=n>=2&&(n<4||panelAcik)?1:0;hd.mev=n>=2&&(n<4||mevAcik)?1:0;if(n!==1)saat=n===3?21:15.5;kKam(n)}
    else{const L=LN[n];OC.enabled=false;serbest=false;yaprakK(null);hd.rise=1;hd.pan=0;hd.mev=0;hd.kar=1;hd.gece=0;saat=13;$("#k-sabit").classList.remove("gece");
-    kh[6]=0;if(L.kam==="genel"||!L.n.length)kh.splice(0,6,0,40,0,Math.PI/4,ISO,680);else{const q=L.n[0];kh.splice(0,6,q.x,q.h,q.z,Math.PI/4+.2,.7,230)}
+    kh[6]=0;if(MOB()){if(L.kam==="genel"||!L.n.length)kh.splice(0,6,...sigKam(n,AZD(),.95));else{const q=L.n[0];kh.splice(0,6,...ortala([q.x,q.h,q.z],Math.PI/4+.2,.7,260,bosluk(n)))}}
+    else if(L.kam==="genel"||!L.n.length)kh.splice(0,6,0,40,0,Math.PI/4,ISO,680);else{const q=L.n[0];kh.splice(0,6,q.x,q.h,q.z,Math.PI/4+.2,.7,230)}
     const o=$("#l-ok");o.classList.remove("ciz");o.classList.toggle("gizli",!L.n.length);void o.getBoundingClientRect();o.classList.add("ciz");vurgula(L.bina?KB.findIndex(b=>b.id===L.bina):null)}},
   bina(){const bi=KB.findIndex(b=>b.id===secId),d=BD[secId];const e=$$("#k-adimlar .adim")[2];
    const mv=(d.mevcut_ges_var||GKS.has(secId))&&d.mevcut_ges_modul?`mevcut ${tr(d.mevcut_ges_modul)} panel (${tr(d.mevcut_ges_kwp,1)} kWp)`:"mevcut panel yok";
    e.querySelector(".n").innerHTML=tr(d.yeni_panel_sayisi)+MW+"yeni panel</small>";
    e.querySelector("p").innerHTML=`${d.ad}. <b>Çatıda şu an: ${mv}.</b> <em>${tr(d.yillik_uretim_mwh,0)} MWh/yıl. Paneller gerçek çatı yüksekliğinde; bina seçicisi bu kamerayı da yönetir.</em>`;
    if(kaynak==="k"&&no===2)kKam(2)},
-  ekranda};
+  ekranda,hazir:()=>hazir};
  // ısı adası oku: sol sütundaki etkin adımın rakamından haritadaki noktaya
  function lOk(){const L=LN[no];if(!L||!L.n.length)return;const q=L.n[0],[px,py]=ekranda(q.x,q.h+4,q.z),sab=$("#l-sabit").getBoundingClientRect(),kr=R.domElement.getBoundingClientRect();
   const ax=kr.left-sab.left+px,ay=kr.top-sab.top+py,nE=$$("#l-adimlar .adim")[no]?.querySelector(".n"),nr=nE?nE.getBoundingClientRect():null;
@@ -999,7 +1057,7 @@ const k3=(()=>{
   et.innerHTML=`<tspan>${L.yer||""}</tspan><tspan class="d" dx="8">${tr(q.c,1)} °C</tspan>`;
   const w=et.getComputedTextLength?et.getComputedTextLength():0,x=Math.max(sol+22,Math.min(sag-w-22,ax-w/2));et.setAttribute("x",x.toFixed(1));et.setAttribute("y",(ay-30).toFixed(1));
   const bb=et.getBBox(),pl=$("#l-pil");pl.setAttribute("x",(bb.x-12).toFixed(1));pl.setAttribute("y",(bb.y-8).toFixed(1));pl.setAttribute("width",(bb.width+24).toFixed(1));pl.setAttribute("height",(bb.height+16).toFixed(1))}
- return api})();
+ return api};
 binaDinle.push(()=>k3&&k3.bina());
 const kIlerle=()=>sahneIlerleme($("#k-sahne"))*KA.length*.9999,lIlerle=()=>sahneIlerleme($("#l-sahne"))*Math.max(1,LN.length)*.9999;
 const k3Kaydir=()=>{if(!k3)return;const lr=$("#l-sahne").getBoundingClientRect(),l=lr.top<innerHeight*.5&&lr.bottom>innerHeight*.5;
@@ -1134,7 +1192,20 @@ function navBoya(){const y=innerHeight*.4;let on=-1;navHedef.forEach((h,i)=>{if(
  if(on!==navOn){navOn=on;const a=NAV[on],n=a&&a.parentElement;if(n&&n.scrollWidth>n.clientWidth)n.scrollTo({left:a.offsetLeft-(n.clientWidth-a.offsetWidth)/2,behavior:"smooth"})}}
 let navOn=-2;
 addEventListener("scroll",()=>requestAnimationFrame(kaydir),{passive:true});kaydir();
-binaSec(secId).catch(e=>console.error(e));
+/* mobil otomatik oynatma */
+const k3Var=()=>!!k3&&k3.hazir();
+otoKur("k",[8,9,6,6,0],k3Kaydir,k3Var);otoKur("l",LN.map(()=>7),k3Kaydir,k3Var);
+otoKur("h",[5,5,6,6,5,0],kaydir);otoKur("a",AD14.map(()=>4),a14Adim,()=>!!A14V);otoKur("v",VA.map(()=>5.5),vAdim);
+kaydir();if(!k3)$("#k-adimlar .adim").classList.add("on");
+/* ağır dosyalar sayfa açıldıktan sonra, sırayla iner; kopan bağlantı yeniden denenir */
+let binaIlk=false;const binaBasla=()=>{if(binaIlk)return;binaIlk=true;binaSec(secId).catch(e=>{binaIlk=false;console.error(e)})};
+const k3Yukle=async()=>{const y=$("#k3yuk");y.disabled=true;y.textContent="3B model yükleniyor…";y.classList.add("on");
+ try{await ucHazir();if(K3&&!K3.ter)await yukle("kampus3b.js");if(!k3){k3=k3Kur();if(k3){k3.bina();kaydir()}}}
+ catch(e){y.disabled=false;y.textContent="3B model inemedi · Yeniden dene"}binaBasla()};
+$("#k3yuk").onclick=k3Yukle;
+addEventListener("online",()=>{if(!k3)k3Yukle();binaBasla()});
+new IntersectionObserver((g,o)=>{if(g.some(x=>x.isIntersecting)){o.disconnect();binaBasla()}},{rootMargin:"1200px"}).observe($("#a-sahne"));
+if(document.readyState==="complete")k3Yukle();else addEventListener("load",k3Yukle);
 })();
 </script>
 </body>

@@ -185,9 +185,11 @@ async function maketKur(kap, v, ops = {}) {
 
   // ---- akıcı kontrol: sönümlü döndürme/kaydırma, imlecin altına yumuşak yakınlaşma, isteğe bağlı yavaş tur
   const OC = new THREE.OrbitControls(C, R.domElement); OC.enableDamping = true; OC.dampingFactor = 0.075; OC.rotateSpeed = 0.55;
-  OC.maxPolarAngle = 1.45; OC.minDistance = 20; OC.maxDistance = D * 2.2; OC.target.set(0, 6, 0); OC.autoRotate = !!ops.tur; OC.autoRotateSpeed = 0.35; OC.enableZoom = false;
+  OC.maxPolarAngle = 1.45; OC.minDistance = 20; OC.maxDistance = D * 2.2; OC.target.set(0, 6, 0); OC.autoRotate = !!ops.tur; OC.autoRotateSpeed = 1.2; OC.enableZoom = false;
   const ray = new THREE.Raycaster(), fare = new THREE.Vector2(), duzlem = new THREE.Plane(new THREE.Vector3(0, 1, 0), -4), nokta = new THREE.Vector3();
-  let zoom = null, kir = performance.now() + 2500, olu = false;
+  let zoom = null, kir = performance.now() + 2500, olu = false, gizli = false;
+  // mobil: maket kendiliğinden döner, parmak yalnız sayfayı kaydırır; dönerken her açıda kadraja sığar
+  if (ops.sigdir) { OC.enabled = false; OC.maxDistance = D * 4; OC.target.y = -D * 0.08; R.domElement.style.pointerEvents = "none"; R.domElement.style.touchAction = "auto"; }
   R.domElement.addEventListener("wheel", e => { e.preventDefault(); const d = C.position.distanceTo(OC.target), cur = zoom ? zoom.d : d;
     const nd2 = Math.max(OC.minDistance, Math.min(OC.maxDistance, cur * Math.pow(1.0018, e.deltaY * (e.deltaMode === 1 ? 33 : 1))));
     const r = R.domElement.getBoundingClientRect(); fare.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1); ray.setFromCamera(fare, C);
@@ -195,10 +197,11 @@ async function maketKur(kap, v, ops = {}) {
   ["pointerdown", "pointermove"].forEach(o => R.domElement.addEventListener(o, e => { if (o === "pointerdown" || e.buttons) { kir = performance.now() + 1200; OC.autoRotate = false; } }));
   OC.addEventListener("change", () => { kir = Math.max(kir, performance.now() + 300); });
 
-  function boyut() { const w = kap.clientWidth, h = kap.clientHeight; if (!w || !h) return; R.setSize(w, h); C.aspect = w / h; C.updateProjectionMatrix(); kir = performance.now() + 300; }
+  function boyut() { const w = kap.clientWidth, h = kap.clientHeight; if (!w || !h) return; R.setSize(w, h); C.aspect = w / h; C.updateProjectionMatrix();
+    if (ops.sigdir) C.position.sub(OC.target).setLength(D * Math.max(1.25, 2.02 / C.aspect)).add(OC.target); kir = performance.now() + 300; }
   addEventListener("resize", boyut); boyut();
   let son = performance.now();
-  (function dongu(t) { if (olu) return; requestAnimationFrame(dongu); const dt = Math.min(0.1, (t - son) / 1000); son = t;
+  (function dongu(t) { if (olu) return; requestAnimationFrame(dongu); if (gizli) { son = t; return; } const dt = Math.min(0.1, (t - son) / 1000); son = t;
     if (zoom) { const d = C.position.distanceTo(OC.target), d2 = d + (zoom.d - d) * (1 - Math.exp(-dt * 14)), s = d2 / d;
       OC.target.sub(zoom.p).multiplyScalar(s).add(zoom.p); C.position.sub(zoom.p).multiplyScalar(s).add(zoom.p); if (Math.abs(zoom.d - d2) < d2 * 0.002) zoom = null; }
     OC.update(); if (!OC.autoRotate && !zoom && t > kir) return; R.render(S, C); })(performance.now());
@@ -207,7 +210,7 @@ async function maketKur(kap, v, ops = {}) {
     gun(el, az, golgede) { const acik = el > 1; boya(acik ? golgede : Array.from({length: NP}, (_, i) => i));
       gun.position.copy(gunesYonu(Math.max(el, 2), az)).multiplyScalar(D * 1.6); gun.intensity = acik ? 0.95 : 0;
       R.shadowMap.needsUpdate = true; kir = performance.now() + 300; },
-    panel(g) { panel.visible = g; kir = performance.now() + 300; }, tur(a) { OC.autoRotate = a; }, boyut,
+    panel(g) { panel.visible = g; kir = performance.now() + 300; }, tur(a) { OC.autoRotate = a; }, goster(a) { gizli = !a; kir = performance.now() + 300; }, boyut,
     sil() { olu = true; removeEventListener("resize", boyut); OC.dispose(); R.dispose(); R.forceContextLoss(); R.domElement.remove(); },
     istatistik: () => ({ucgen: R.info.render.triangles, cagri: R.info.render.calls}),
     // denetim: verilen açıdan (derece) anlık görüntü — kalite kontrol betikleri için
